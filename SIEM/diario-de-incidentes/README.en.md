@@ -23,6 +23,10 @@ The completed journal is in [`incident-handlers-journal-en.pdf`](incident-handle
 
 ![Journal entry 4](entry-4-en.png)
 
+![Journal entry 5](entry-5-en.png)
+
+![Reflections on the course](reflections-en.png)
+
 ## How the attack happened
 
 | Step | What happened |
@@ -56,6 +60,22 @@ In the third entry, I followed the phishing playbook to investigate ticket A-270
 ## Entry 4: final report review
 
 In the fourth entry, I reviewed the final report of a data breach caused by forced browsing in an e-commerce application. The full analysis is in the [Final report review](../revisao-relatorio-final/README.en.md) project.
+
+## Entry 5: Suricata
+
+In the fifth entry, I documented the use of Suricata, an open-source IDS, to test a rule against a packet capture and analyze the `fast.log` and `eve.json` logs. The full analysis is in the [Suricata rules and logs](../suricata-regras-e-logs/README.en.md) project.
+
+## Final journal review
+
+At the end of the course, I reviewed the whole journal. I rewrote the descriptions to show which phase of the NIST incident response lifecycle each investigation happened in, detailed the use of VirusTotal and Suricata, and answered the three reflection questions about the course.
+
+| Entry | Topic | NIST phase |
+|---|---|---|
+| 1 | Ransomware at a clinic | Detection and Analysis |
+| 2 | Malicious hash on VirusTotal | Detection and Analysis |
+| 3 | Phishing alert ticket | Detection and Analysis |
+| 4 | Final report review | Post-Incident Activity |
+| 5 | Suricata rules and logs | Preparation, Detection and Analysis |
 
 ## What I learned
 

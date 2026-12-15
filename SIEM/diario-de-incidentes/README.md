@@ -23,6 +23,10 @@ O diário preenchido está em [`diario-de-incidentes.pdf`](diario-de-incidentes.
 
 ![Registro 4 do diário](registro-4.png)
 
+![Registro 5 do diário](registro-5.png)
+
+![Reflexões sobre o curso](reflexoes.png)
+
 ## Como o ataque aconteceu
 
 | Etapa | O que aconteceu |
@@ -56,6 +60,22 @@ No terceiro registro, segui o playbook de phishing para investigar o tíquete A-
 ## Registro 4: revisão do relatório final
 
 No quarto registro, revisei o relatório final de uma violação de dados causada por navegação forçada em um aplicativo de e-commerce. A análise completa está no projeto [Revisão do relatório final](../revisao-relatorio-final/).
+
+## Registro 5: Suricata
+
+No quinto registro, documentei o uso do Suricata, um IDS de código aberto, para testar uma regra contra uma captura de pacotes e analisar os logs `fast.log` e `eve.json`. A análise completa está no projeto [Regras e logs do Suricata](../suricata-regras-e-logs/).
+
+## Revisão final do diário
+
+No fim do curso, revisei o diário inteiro. Reescrevi as descrições para indicar em qual fase do ciclo de vida de resposta a incidentes da NIST cada investigação aconteceu, detalhei o uso do VirusTotal e do Suricata e respondi às três perguntas de reflexão sobre o curso.
+
+| Registro | Tema | Fase da NIST |
+|---|---|---|
+| 1 | Ransomware em uma clínica | Detecção e Análise |
+| 2 | Hash malicioso no VirusTotal | Detecção e Análise |
+| 3 | Tíquete de alerta de phishing | Detecção e Análise |
+| 4 | Revisão do relatório final | Atividade Pós-Incidente |
+| 5 | Regras e logs do Suricata | Preparação, Detecção e Análise |
 
 ## O que aprendi
 
