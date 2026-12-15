@@ -19,6 +19,7 @@ Projetos práticos do Google Cybersecurity Professional Certificate, com foco em
 | SIEM | [Pirâmide da Dor com VirusTotal](SIEM/piramide-da-dor-virustotal/) | VirusTotal, IoCs, Pirâmide da Dor, MITRE ATT&CK |
 | SIEM | [Tíquete de alerta de phishing](SIEM/tiquete-de-alerta-phishing/) | Playbook de phishing, triagem de alertas, encaminhamento de tíquetes |
 | SIEM | [Revisão do relatório final](SIEM/revisao-relatorio-final/) | Ciclo de vida de incidentes, análise de causa raiz, lições aprendidas |
+| SIEM | [Regras e logs do Suricata](SIEM/suricata-regras-e-logs/) | Suricata (IDS), escrita e teste de regras, análise de logs com jq |
 
 ## Autor
 

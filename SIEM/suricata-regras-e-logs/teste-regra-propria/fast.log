@@ -1,0 +1,5 @@
+11/23/2022-09:38:34.060000  [**] [1:12345:3] GET on wire [**] [Classification: (null)] [Priority: 3] {TCP} 172.21.224.2:49652 -> 142.250.1.139:80
+11/23/2022-09:38:34.060000  [**] [1:1000001:1] Command-line HTTP client (curl or wget) [**] [Classification: Potential Corporate Privacy Violation] [Priority: 3] {TCP} 172.21.224.2:49652 -> 142.250.1.139:80
+11/23/2022-09:38:34.240000  [**] [1:12345:3] GET on wire [**] [Classification: (null)] [Priority: 3] {TCP} 172.21.224.7:52000 -> 142.250.1.139:80
+11/23/2022-09:38:34.240000  [**] [1:1000001:1] Command-line HTTP client (curl or wget) [**] [Classification: Potential Corporate Privacy Violation] [Priority: 3] {TCP} 172.21.224.7:52000 -> 142.250.1.139:80
+11/23/2022-09:38:34.150000  [**] [1:12345:3] GET on wire [**] [Classification: (null)] [Priority: 3] {TCP} 172.21.224.5:51000 -> 142.250.1.102:80

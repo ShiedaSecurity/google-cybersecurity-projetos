@@ -1,0 +1,2 @@
+alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"GET on wire"; flow:established,to_server; content:"GET"; http_method; sid:12345; rev:3;)
+alert http $HOME_NET any -> $EXTERNAL_NET any (msg:"Command-line HTTP client (curl or wget)"; flow:established,to_server; http.user_agent; pcre:"/^(curl|wget)\//i"; classtype:policy-violation; priority:3; sid:1000001; rev:1;)
