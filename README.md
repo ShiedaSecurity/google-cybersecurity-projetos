@@ -23,9 +23,15 @@ Projetos práticos do Google Cybersecurity Professional Certificate, com foco em
 
 ## Certificados
 
-| Curso | Concluído em | Verificação |
-|---|---|---|
-| Assets, Threats, and Vulnerabilities | 04/12/2026 | [Coursera](https://coursera.org/verify/NZV9CNXT3SOD) · [imagem](certificados/assets-threats-and-vulnerabilities.jpg) |
+Progresso: **5 de 9 cursos** concluídos.
+
+| # | Curso | Concluído em | Verificação |
+|---|---|---|---|
+| 1 | Foundations of Cybersecurity | ago. 2026 | [Coursera](https://www.coursera.org/account/accomplishments/records/GA8IOQXLGCTR) |
+| 2 | Play It Safe: Manage Security Risks | set. 2026 | [Coursera](https://www.coursera.org/account/accomplishments/records/EU02UBX6FC89) |
+| 3 | Connect and Protect: Networks and Network Security | set. 2026 | [Coursera](https://coursera.org/verify/E9ZDN2ZLIMTO) |
+| 4 | Tools of the Trade: Linux and SQL | nov. 2026 | [Coursera](https://coursera.org/verify/EIK89NYE8WIC) |
+| 5 | Assets, Threats, and Vulnerabilities | 04/12/2026 | [Coursera](https://coursera.org/verify/NZV9CNXT3SOD) · [imagem](certificados/assets-threats-and-vulnerabilities.jpg) |
 
 ## Autor
 
