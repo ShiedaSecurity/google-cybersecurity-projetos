@@ -21,6 +21,12 @@ Projetos práticos do Google Cybersecurity Professional Certificate, com foco em
 | SIEM | [Revisão do relatório final](SIEM/revisao-relatorio-final/) | Ciclo de vida de incidentes, análise de causa raiz, lições aprendidas |
 | SIEM | [Regras e logs do Suricata](SIEM/suricata-regras-e-logs/) | Suricata (IDS), escrita e teste de regras, análise de logs com jq |
 
+## Certificados
+
+| Curso | Concluído em | Verificação |
+|---|---|---|
+| Assets, Threats, and Vulnerabilities | 04/12/2026 | [Coursera](https://coursera.org/verify/NZV9CNXT3SOD) · [imagem](certificados/assets-threats-and-vulnerabilities.jpg) |
+
 ## Autor
 
 **Jose Italo** · [@shiedahacker](https://github.com/shiedahacker)
