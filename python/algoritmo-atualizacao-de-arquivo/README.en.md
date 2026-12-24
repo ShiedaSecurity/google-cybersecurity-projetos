@@ -11,7 +11,9 @@ In this activity, I work in security at a company that only lets some IP address
 
 I wrote a Python script that takes these IPs out of the file, so I do not have to delete them one by one.
 
-The activity document is in [`file-update-algorithm-en.pdf`](file-update-algorithm-en.pdf), and the code is in [`codigo/algoritmo_allow_list.py`](codigo/algoritmo_allow_list.py). The messages the code prints are in Portuguese.
+I am adopting the good practice of writing code in English, from the variable names to the messages on the screen. It is also a way to improve my English while I study.
+
+The activity document is in [`file-update-algorithm-en.pdf`](file-update-algorithm-en.pdf), and the code is in [`codigo/update_allow_list.py`](codigo/update_allow_list.py).
 
 ## The code
 

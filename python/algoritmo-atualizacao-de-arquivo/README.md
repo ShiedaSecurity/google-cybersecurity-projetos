@@ -11,7 +11,9 @@ Nesta atividade, eu trabalho na segurança de uma empresa que só deixa alguns I
 
 Fiz um código em Python que tira esses IPs do arquivo, para não precisar apagar um por um.
 
-O documento da atividade está em [`algoritmo-atualizacao-de-arquivo.pdf`](algoritmo-atualizacao-de-arquivo.pdf), e o código está em [`codigo/algoritmo_allow_list.py`](codigo/algoritmo_allow_list.py).
+Estou adotando a boa prática de escrever o código em inglês, desde o nome das variáveis até as mensagens que aparecem na tela. Também é um jeito de melhorar o meu inglês enquanto estudo.
+
+O documento da atividade está em [`algoritmo-atualizacao-de-arquivo.pdf`](algoritmo-atualizacao-de-arquivo.pdf), e o código está em [`codigo/update_allow_list.py`](codigo/update_allow_list.py).
 
 ## O código
 
