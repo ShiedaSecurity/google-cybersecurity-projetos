@@ -3,67 +3,51 @@
 # Python algorithm to update an allow list
 
 > **Context:** Google Cybersecurity Professional Certificate (Automate Cybersecurity Tasks with Python course)
-> **Skills:** Python, file handling, lists, loops, conditionals, access control automation
+> **Skills:** Python, opening and writing files, lists, `for` loop, `if` conditional
 
 ## Project description
 
-In this activity, I worked as a security analyst at an organization that controls access to restricted content by IP address. The IP addresses with permission are in the `allow_list.txt` file, the allow list. I also received a remove list (`remove_list`) with the IP addresses that should no longer have access.
+In this activity, I work in security at a company that only lets some IP addresses access restricted content. These IPs are in the file `allow_list.txt`. When an IP loses access, it has to leave this list.
 
-I created a Python algorithm that opens the file, removes these IP addresses and saves the updated list. Doing this by hand is slow and easy to get wrong. With the algorithm, the update is fast and always the same.
+I wrote a Python script that takes these IPs out of the file, so I do not have to delete them one by one.
 
-The completed document is in [`file-update-algorithm-en.pdf`](file-update-algorithm-en.pdf), and the full code is in [`codigo/update_allow_list.py`](codigo/update_allow_list.py).
+The activity document is in [`file-update-algorithm-en.pdf`](file-update-algorithm-en.pdf), and the code is in [`codigo/algoritmo_allow_list.py`](codigo/algoritmo_allow_list.py). The comments in the code are in Portuguese.
 
-### Preview
+## The code
+
+![Full code in VS Code](prints/codigo-completo.png)
+
+| Part | What it does |
+|---|---|
+| `with open(import_file, "r") as file:` | Opens the file only to read. `with` closes the file by itself at the end |
+| `file.read()` | Reads everything and gives it back as one single text |
+| `ip_addresses.split()` | Separates the text and creates a list, with one IP in each position |
+| `for element in remove_list:` | Goes through the IPs that have to leave, one at a time |
+| `if element in ip_addresses:` | Checks whether the IP is in the list, to avoid an error |
+| `ip_addresses.remove(element)` | Takes the IP out of the list |
+| `"\n".join(ip_addresses)` | Joins the list into a text again, with one IP per line |
+| `file.write(ip_addresses)` | Saves the new list to the file |
+
+`.remove()` only takes out the first value it finds. It works here because there are no repeated IPs in the list.
+
+## Testing
+
+The code was run in VS Code, with Python 3.15.2. The IPs are examples, not the ones from the lab.
+
+![Terminal output](prints/saida-no-terminal.png)
+
+The list had [17 IPs before](codigo/allow_list-antes.txt) and [13 after](codigo/allow_list-depois.txt). The 4 IPs from `remove_list` are gone.
+
+## What I learned
+
+- Text and list are different things in Python. To take out an IP, I first had to turn the text into a list with `.split()`.
+- `"w"` deletes what was in the file before writing. If I make a mistake in this part, I can lose the list, so it is good to keep a copy.
+- Putting `print()` between the parts helps to see what the code is doing.
+
+## Document pages
 
 ![Page 1](page-1-en.png)
 
 ![Page 2](page-2-en.png)
 
-## The algorithm
-
-```python
-import_file = "allow_list.txt"
-
-with open(import_file, "r") as file:
-    ip_addresses = file.read()
-
-ip_addresses = ip_addresses.split()
-
-for element in remove_list:
-    if element in ip_addresses:
-        ip_addresses.remove(element)
-
-ip_addresses = "\n".join(ip_addresses)
-
-with open(import_file, "w") as file:
-    file.write(ip_addresses)
-```
-
-| Step | Code | What it does |
-|---|---|---|
-| Open the file | `with open(import_file, "r") as file:` | Opens the list for reading. `with` closes the file automatically at the end of the block |
-| Read the content | `file.read()` | Returns the whole file content as a single string |
-| Convert to a list | `ip_addresses.split()` | Splits the string at spaces and line breaks, creating a list of IP addresses |
-| Go through the remove list | `for element in remove_list:` | Repeats the block for each IP address in the remove list |
-| Remove the IP address | `if element in ip_addresses:` and `.remove(element)` | Removes the IP address only if it is there, to avoid an error |
-| Write the file | `"\n".join(...)` and `file.write(...)` | Joins the list with one IP address per line and replaces the file content |
-
-**Why `.remove()` works here:** it only deletes the first occurrence of the value. Because the list has no duplicate IP addresses, each removed IP address is gone completely.
-
-## Test I ran
-
-I tested the code with an example file I created myself, with 17 IP addresses, and a remove list with 4 IP addresses. The IP addresses are examples, not the ones from the lab.
-
-| | Number of IP addresses |
-|---|---|
-| Before ([`allow_list-antes.txt`](codigo/allow_list-antes.txt)) | 17 |
-| After ([`allow_list-depois.txt`](codigo/allow_list-depois.txt)) | 13 |
-
-The 4 IP addresses from the remove list were removed, and the others stayed in the same order.
-
-## What I learned
-
-- `with` is the safest way to open files because it closes the file even if an error happens in the middle of the block.
-- The `"w"` mode deletes the old content before writing. Because of this, it is important to have the complete list in memory before writing.
-- The conditional before `.remove()` keeps the program from stopping when an IP address from the remove list is no longer on the allow list.
-- In the test, I noticed that `.join()` does not add a line break after the last IP address. This does not change the result, but it is a detail to remember if another program reads the file.
+![Page 3](page-3-en.png)
