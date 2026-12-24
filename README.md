@@ -20,6 +20,7 @@ Projetos práticos do Google Cybersecurity Professional Certificate, com foco em
 | SIEM | [Tíquete de alerta de phishing](SIEM/tiquete-de-alerta-phishing/) | Playbook de phishing, triagem de alertas, encaminhamento de tíquetes |
 | SIEM | [Revisão do relatório final](SIEM/revisao-relatorio-final/) | Ciclo de vida de incidentes, análise de causa raiz, lições aprendidas |
 | SIEM | [Regras e logs do Suricata](SIEM/suricata-regras-e-logs/) | Suricata (IDS), escrita e teste de regras, análise de logs com jq |
+| Python | [Algoritmo para atualizar uma lista de permissões](python/algoritmo-atualizacao-de-arquivo/) | Python, manipulação de arquivos, loops, condicionais |
 
 ## Certificados
 
