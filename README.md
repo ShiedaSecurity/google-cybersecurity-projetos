@@ -26,7 +26,7 @@ Projetos práticos do Google Cybersecurity Professional Certificate, com foco em
 
 ## Certificados
 
-Concluí o **Google Cybersecurity Professional Certificate** em 31/12/2026, com os **9 cursos**. [Verificar no Coursera](https://coursera.org/verify/professional-cert/DO5ZV74NWPGQ)
+Concluí o **Google Cybersecurity Professional Certificate** em 31/12/2026, com os **9 cursos**. [Verificar no Coursera](https://coursera.org/verify/professional-cert/DO5ZV74NWPGQ) · [Abrir em PDF](certificados/google-cybersecurity-professional-certificate.pdf)
 
 ![Certificado profissional Google Cybersecurity de Jose Italo Silva, 31 de dezembro de 2026](certificados/google-cybersecurity-professional-certificate.png)
 
