@@ -1,6 +1,6 @@
 # Google Cybersecurity Certificate: Projetos Práticos
 
-Projetos práticos do Google Cybersecurity Professional Certificate, com foco em **SOC Analyst I / Blue Team**.
+Projetos práticos do Google Cybersecurity Professional Certificate, com foco em **SOC Analyst I / Blue Team**. Certificado concluído em 31/12/2026.
 
 ## Projetos
 
@@ -26,7 +26,9 @@ Projetos práticos do Google Cybersecurity Professional Certificate, com foco em
 
 ## Certificados
 
-Progresso: **5 de 9 cursos** concluídos.
+Concluí o **Google Cybersecurity Professional Certificate** em 31/12/2026, com os **9 cursos**. [Verificar no Coursera](https://coursera.org/verify/professional-cert/DO5ZV74NWPGQ)
+
+![Certificado profissional Google Cybersecurity de Jose Italo Silva, 31 de dezembro de 2026](certificados/google-cybersecurity-professional-certificate.png)
 
 | # | Curso | Concluído em | Verificação |
 |---|---|---|---|
@@ -35,7 +37,11 @@ Progresso: **5 de 9 cursos** concluídos.
 | 3 | Connect and Protect: Networks and Network Security | set. 2026 | [Coursera](https://coursera.org/verify/E9ZDN2ZLIMTO) |
 | 4 | Tools of the Trade: Linux and SQL | nov. 2026 | [Coursera](https://coursera.org/verify/EIK89NYE8WIC) |
 | 5 | Assets, Threats, and Vulnerabilities | 04/12/2026 | [Coursera](https://coursera.org/verify/NZV9CNXT3SOD) · [imagem](certificados/assets-threats-and-vulnerabilities.jpg) |
+| 6 | Sound the Alarm: Detection and Response | dez. 2026 | [Certificado profissional](https://coursera.org/verify/professional-cert/DO5ZV74NWPGQ) |
+| 7 | Automate Cybersecurity Tasks with Python | dez. 2026 | [Certificado profissional](https://coursera.org/verify/professional-cert/DO5ZV74NWPGQ) |
+| 8 | Put It to Work: Prepare for Cybersecurity Jobs | dez. 2026 | [Certificado profissional](https://coursera.org/verify/professional-cert/DO5ZV74NWPGQ) |
+| 9 | Accelerate Your Job Search with AI | dez. 2026 | [Certificado profissional](https://coursera.org/verify/professional-cert/DO5ZV74NWPGQ) |
 
 ## Autor
 
-**Jose Italo** · [@shiedahacker](https://github.com/shiedahacker)
+**Jose Italo** · [@ShiedaSecurity](https://github.com/ShiedaSecurity)
